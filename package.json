@@ -1,0 +1,19 @@
+{
+  "name": "hotmart-automation",
+  "version": "1.0.0",
+  "description": "Node.js and Playwright service for automating Hotmart checkout payment flows.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo:oxxo": "node index.js oxxo",
+    "demo:spei": "node index.js spei",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "playwright": "^1.57.0"
+  }
+}
